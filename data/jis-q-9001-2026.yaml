@@ -1,0 +1,97 @@
+---
+id: JISQ90012026
+schema_version: v1.5.6
+type: standard
+title:
+- language: ja
+  script: Jpan
+  content: 品質マネジメントシステム－要求事項
+- language: en
+  script: Latn
+  content: Quality management systems-Requirements
+source:
+- type: src
+  content: https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS+Q+9001%3A2026
+docidentifier:
+- content: JIS Q 9001:2026
+  type: JIS
+  primary: true
+docnumber: Q9001
+date:
+- type: issued
+  at: '2026-12-21'
+contributor:
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般財団法人　日本規格協会
+    - language: en
+      script: Latn
+      content: Japanese Industrial Standards
+- role:
+  - type: author
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般財団法人　日本規格協会
+    - language: en
+      script: Latn
+      content: Japanese Industrial Standards
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般財団法人　日本規格協会
+    - language: en
+      script: Latn
+      content: Japanese Industrial Standards
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    subdivision:
+    - name:
+      - content: 一般財団法人　日本規格協会
+      type: technical-committee
+language:
+- ja
+script:
+- Jpan
+abstract:
+- language: ja
+  script: Jpan
+  content: |-
+    この規格は，次の場合の品質マネジメントシステムに関する要求事項について規定する。
+    a)	組織が，顧客要求事項及び適用される法令・規制要求事項を満たした製品及びサービスを一貫して提供する能力をもつことを実証する必要がある場合。
+    b)	組織が，品質マネジメントシステムの改善のプロセスを含むシステムの効果的な適用，並びに顧客要求事項及び適用される法令・規制要求事項への適合の保証を通して，顧客満足の向上を目指す場合。
+    この規格の要求事項は，汎用性がある。
+    この規格は，業種・形態，規模，又は提供する製品及びサービスを問わず，あらゆる組織に適用可能である。
+    注記1	この規格の“製品”又は“サービス”という用語は，顧客向けに意図した製品及びサービス，又は顧客に要求された製品及びサービスに限定して用いる。
+    注記2	法令・規制要求事項は，法的要求事項と表現することもある。
+    注記3	この規格の対応国際規格及びその対応の程度を表す記号を，次に示す。
+    ISO 9001:2026，Quality management systems－Requirements（IDT）
+    なお，対応の程度を表す記号“IDT”は，ISO/IEC Guide 21-1に基づき，“一致している”ことを示す。
+status:
+  stage:
+    content: valid
+ext:
+  schema_version: v1.0.2
+  doctype:
+    content: japanese-industrial-standard
+  flavor: jis
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  structuredidentifier:
+    type: JIS
+    project_number:
+      content: Q9001

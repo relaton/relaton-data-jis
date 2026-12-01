@@ -1,0 +1,100 @@
+---
+id: JISQ90002026
+schema_version: v1.5.6
+type: standard
+title:
+- language: ja
+  script: Jpan
+  content: 品質マネジメント－基本及び用語
+- language: en
+  script: Latn
+  content: Quality management-Fundamentals and vocabulary
+source:
+- type: src
+  content: https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS+Q+9000%3A2026
+docidentifier:
+- content: JIS Q 9000:2026
+  type: JIS
+  primary: true
+docnumber: Q9000
+date:
+- type: issued
+  at: '2026-12-21'
+contributor:
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般財団法人　日本規格協会
+    - language: en
+      script: Latn
+      content: Japanese Industrial Standards
+- role:
+  - type: author
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般財団法人　日本規格協会
+    - language: en
+      script: Latn
+      content: Japanese Industrial Standards
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般財団法人　日本規格協会
+    - language: en
+      script: Latn
+      content: Japanese Industrial Standards
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    subdivision:
+    - name:
+      - content: 一般財団法人　日本規格協会
+      type: technical-committee
+language:
+- ja
+script:
+- Jpan
+abstract:
+- language: ja
+  script: Jpan
+  content: |-
+    この規格は，次の組織及び人に広く適用可能な，品質マネジメントの基本概念及び原則について規定する。
+    －	品質マネジメントシステム（QMS）の実施を通して持続的成功を求める組織
+    －	要求事項に適合する製品及びサービスを一貫して提供するための組織の能力について，信頼感を得ようとする顧客
+    －	製品及びサービスの要求事項が満たされるという信頼感を，自らのサプライチェーンに対して得ようとする組織
+    －	品質マネジメントで用いる用語の共通理解を通して，コミュニケーションを改善しようとする組織及び利害関係者
+    －	JIS Q 9001の要求事項に対する適合性評価を行う組織
+    －	品質マネジメントに関する教育・訓練，評価又は助言の提供者
+    －	関連する規格の作成者
+    また，この規格は，ISO/TC 176によって作成された品質マネジメント規格及びQMS規格を基礎として作成された全てのJISに適用される用語及び定義も規定している。
+    この規格は，組織の規模，複雑さ又はビジネスモデルを問わず，全ての組織に適用可能である。
+status:
+  stage:
+    content: valid
+ext:
+  schema_version: v1.0.2
+  doctype:
+    content: japanese-industrial-standard
+  flavor: jis
+  ics:
+  - code: 01.040.03
+    text: Services. Company organization, management and quality. Administration.
+      Transport. Sociology. (Vocabularies)
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  structuredidentifier:
+    type: JIS
+    project_number:
+      content: Q9000
