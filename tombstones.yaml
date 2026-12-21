@@ -31,6 +31,18 @@
   file: data/jis-b-1584-3-2010.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
   run_id: '44822199220'
+- id: JISB606612013
+  file: data/jis-b-6066-1-2013.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISB606622013
+  file: data/jis-b-6066-2-2013.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISB75242008
+  file: data/jis-b-7524-2008.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISB77262017
   file: data/jis-b-7726-2017.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
@@ -39,6 +51,14 @@
   file: data/jis-b-7730-2017.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
   run_id: '44822199220'
+- id: JISB832912015
+  file: data/jis-b-8329-1-2015.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISB832922015
+  file: data/jis-b-8329-2-2015.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISB86302009
   file: data/jis-b-8630-2009.yaml
   tombstoned_at: '2026-10-20T19:28:52Z'
@@ -79,6 +99,46 @@
   file: data/jis-c-8473-2009.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
   run_id: '44822199220'
+- id: JISG05612020
+  file: data/jis-g-0561-2020.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG31242022
+  file: data/jis-g-3124-2022.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG31992021
+  file: data/jis-g-3199-2021.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG34572020
+  file: data/jis-g-3457-2020.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG34582020
+  file: data/jis-g-3458-2020.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG34782021
+  file: data/jis-g-3478-2021.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG34792021
+  file: data/jis-g-3479-2021.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG350712021
+  file: data/jis-g-3507-1-2021.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG350812021
+  file: data/jis-g-3508-1-2021.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISG350912021
+  file: data/jis-g-3509-1-2021.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISG43092013
   file: data/jis-g-4309-2013.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
@@ -123,14 +183,130 @@
   file: data/jis-k-5665-2018.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
   run_id: '44822199220'
+- id: JISK640422015
+  file: data/jis-k-6404-2-2015.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISK71362000
   file: data/jis-k-7136-2000.yaml
   tombstoned_at: '2026-10-20T19:28:52Z'
   run_id: '39473166908'
+- id: JISK73412006
+  file: data/jis-k-7341-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISK736111997
   file: data/jis-k-7361-1-1997.yaml
   tombstoned_at: '2026-10-20T19:28:52Z'
   run_id: '39473166908'
+- id: JISK80302010
+  file: data/jis-k-8030-2010.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK80342006
+  file: data/jis-k-8034-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK80512010
+  file: data/jis-k-8051-2010.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK80562010
+  file: data/jis-k-8056-2010.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK81012006
+  file: data/jis-k-8101-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK81162006
+  file: data/jis-k-8116-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK82832006
+  file: data/jis-k-8283-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK83082011
+  file: data/jis-k-8308-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK83522011
+  file: data/jis-k-8352-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK83592006
+  file: data/jis-k-8359-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK83902011
+  file: data/jis-k-8390-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK83921994
+  file: data/jis-k-8392-1994.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK83921994AMENDMENT12006
+  file: data/jis-k-8392-1994-amendment-1-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK84622011
+  file: data/jis-k-8462-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK84652011
+  file: data/jis-k-8465-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK84942011
+  file: data/jis-k-8494-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK85142011
+  file: data/jis-k-8514-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK85172006
+  file: data/jis-k-8517-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK86222022
+  file: data/jis-k-8622-2022.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK86352011
+  file: data/jis-k-8635-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK86802006
+  file: data/jis-k-8680-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK87322011
+  file: data/jis-k-8732-2011.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK87362018
+  file: data/jis-k-8736-2018.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK88212016
+  file: data/jis-k-8821-2016.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK88912006
+  file: data/jis-k-8891-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK89512006
+  file: data/jis-k-8951-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISK90052006
+  file: data/jis-k-9005-2006.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISL10762012
   file: data/jis-l-1076-2012.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
@@ -151,6 +327,26 @@
   file: data/jis-m-8134-1994.yaml
   tombstoned_at: '2026-10-20T19:28:52Z'
   run_id: '39473166908'
+- id: JISQ140662012
+  file: data/jis-q-14066-2012.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISQ90002015
+  file: data/jis-q-9000-2015.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISQ90012015
+  file: data/jis-q-9001-2015.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISQ90012015AMENDMENT12025
+  file: data/jis-q-9001-2015-amendment-1-2025.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
+- id: JISR22162005
+  file: data/jis-r-2216-2005.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISX05202014
   file: data/jis-x-0520-2014.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
@@ -175,6 +371,10 @@
   file: data/jis-z-1516-2003.yaml
   tombstoned_at: '2026-11-20T23:04:39Z'
   run_id: '44822199220'
+- id: JISZ22762012
+  file: data/jis-z-2276-2012.yaml
+  tombstoned_at: '2026-12-21T23:00:57Z'
+  run_id: '50908370252'
 - id: JISZ43452017
   file: data/jis-z-4345-2017.yaml
   tombstoned_at: '2026-10-20T19:28:52Z'

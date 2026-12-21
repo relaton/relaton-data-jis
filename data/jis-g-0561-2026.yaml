@@ -1,0 +1,83 @@
+---
+id: JISG05612026
+schema_version: v1.5.6
+type: standard
+title:
+- language: ja
+  script: Jpan
+  content: 鋼の焼入性試験方法（一端焼入方法）
+- language: en
+  script: Latn
+  content: Method of hardenability test for steel (End quenching method)
+source:
+- type: src
+  content: https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS+G+0561%3A2026
+- type: pdf
+  content: https://webdesk.jsa.or.jp/preview/pre_jis_g_00561_000_000_2026_j_ed10_ch.pdf
+docidentifier:
+- content: JIS G 0561:2026
+  type: JIS
+  primary: true
+docnumber: G0561
+date:
+- type: issued
+  at: '2026-12-21'
+contributor:
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般財団法人　日本規格協会
+    - language: en
+      script: Latn
+      content: Japanese Industrial Standards
+- role:
+  - type: author
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般社団法人　日本鉄鋼連盟
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: ja
+      script: Jpan
+      content: 一般社団法人　日本鉄鋼連盟
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    subdivision:
+    - name:
+      - content: 一般社団法人　日本鉄鋼連盟
+      type: technical-committee
+language:
+- ja
+script:
+- Jpan
+abstract:
+- language: ja
+  script: Jpan
+  content: この規格は，鋼の焼入性を一端焼入方法（ジョミニー試験）によって測定する試験方法について規定する。
+status:
+  stage:
+    content: valid
+ext:
+  schema_version: v1.0.2
+  doctype:
+    content: japanese-industrial-standard
+  flavor: jis
+  ics:
+  - code: 77.040.99
+    text: Other methods of testing of metals
+  - code: 77.080.20
+    text: Steels
+  structuredidentifier:
+    type: JIS
+    project_number:
+      content: G0561

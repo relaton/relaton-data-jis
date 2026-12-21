@@ -16,6 +16,8 @@ source:
   content: https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS+Q+1011%3A2024
 - type: pdf
   content: https://webdesk.jsa.or.jp/preview/pre_jis_q_01011_000_000_2024_j_ed10_ch.pdf
+- type: pdf
+  content: https://webdesk.jsa.or.jp/preview/pre_jis_q_01011_000_000_2024_e_ed10_ch.pdf
 docidentifier:
 - content: JIS Q 1011:2024
   type: JIS
@@ -66,8 +68,10 @@ contributor:
       type: technical-committee
 language:
 - ja
+- en
 script:
 - Jpan
+- Latn
 abstract:
 - language: ja
   script: Jpan
