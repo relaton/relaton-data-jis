@@ -6,31 +6,41 @@
     "records_fetched": 0,
     "records_unchanged": 0,
     "records_written": 0,
-    "records_failed": 0,
+    "records_failed": 1,
     "records_unindexed": 0,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
-    "sources_fetched": 1,
-    "files_written": 21639
+    "sources_fetched": 0,
+    "files_written": 0
   },
   "timings": {},
-  "upstream_errors": {},
+  "upstream_errors": {
+    "ParseError": 1
+  },
   "lists": {
-    "failed": [],
+    "failed": [
+      {
+        "id": "jis",
+        "url": "https://webdesk.jsa.or.jp/books/",
+        "phase": "fetch",
+        "error": "ParseError",
+        "message": "not strict JSON at byte 0"
+      }
+    ],
     "unindexed": [],
     "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-27T19:08:38+00:00",
-  "finished_at": "2026-12-27T20:26:55+00:00",
-  "duration_seconds": 4697.101,
+  "started_at": "2026-12-28T23:58:15+00:00",
+  "finished_at": "2026-12-29T00:00:41+00:00",
+  "duration_seconds": 145.824,
   "version": 1,
   "dataset": "jis",
   "repository": "relaton/relaton-data-jis",
-  "run_id": "52157248238",
-  "source_revision": "54e2003fc4dc51e9e01a84f721e3cb78b4d962f8",
+  "run_id": "52412646505",
+  "source_revision": "151bb4d70bfcfe41b172ae914bb5aec8033c13ad",
   "options": {
     "output": ".",
     "limit": null,
